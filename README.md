@@ -13,7 +13,7 @@
 </td>
 <td valign="top" width="50%">
 <picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/ShawnZhang0318/ShawnZhang0318/main/assets/build-narrow.svg"><img width="480" src="https://raw.githubusercontent.com/ShawnZhang0318/ShawnZhang0318/main/assets/build.svg" alt="What I build"></picture>
-<p>I build <strong>navigation software</strong> that helps robots use what they’ve seen before to find the places and objects you describe.</p>
+<p>I build systems that turn natural language into robot actions. Inspired by <strong>CaP-X</strong> and its <strong>Code-as-Policy</strong> approach, I translate human instructions into executable code that directly controls robots.</p>
 </td>
 </tr>
 </table>
